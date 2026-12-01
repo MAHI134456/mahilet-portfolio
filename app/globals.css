@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 247 248 250;
+  --surface-elevated: 255 255 255;
+  --foreground: 15 23 42;
+  --muted: 100 116 139;
+  --border: 226 232 240;
+  --glass-bg: 255 255 255;
+  --glass-border: 226 232 240;
+}
+
+.dark {
+  --surface: 28 23 16;
+  --surface-elevated: 36 30 20;
+  --foreground: 240 234 220;
+  --muted: 180 160 120;
+  --border: 60 48 32;
+  --glass-bg: 28 23 16;
+  --glass-border: 60 48 32;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: rgb(var(--surface));
+  color: rgb(var(--foreground));
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+::selection {
+  background-color: rgba(184, 149, 90, 0.25);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#B8955A, #8B6B3A);
+  border-radius: 9999px;
+}
+
+.glass {
+  background: rgba(var(--glass-bg), 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(var(--glass-border), 0.6);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 55%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-grid {
+  background-image: var(--tw-gradient-stops);
+}
+
+.section-container {
+  @apply mx-auto w-full max-w-6xl px-6 sm:px-8 lg:px-10;
+}
+
+.focus-ring {
+  @apply outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-light dark:focus-visible:ring-offset-surface-dark;
+}
+
+/* Custom cursor (desktop only, respects reduced motion via JS check) */
+.cursor-dot {
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  border-radius: 9999px;
+  mix-blend-mode: difference;
+}
+
+/* ── Magazine Hero ─────────────────────────────────────── */
+.hero-magazine {
+  background-color: #F5F0E8;
+  color: #1a1208;
+}
+
+.dark .hero-magazine {
+  background-color: #1c1710;
+  color: #F5F0E8;
+}
+
+.text-gold {
+  color: #B8955A;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #C9A96E 0%, #8B6B3A 50%, #D4A96A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.magazine-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 0.9;
+}
+
+/* Circular rotating badge */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
+
+/* ── Dark mode overrides for cream-background sections ──── */
+/* Skills + Experience/Education use bg-[#F5F0E8] — dark mode flips to near-black */
+.dark .section-cream {
+  background-color: #1c1710;
+}
+
+/* Nav active pill + focus ring → gold */
+.focus-ring {
+  outline: none;
+}
+.focus-ring:focus-visible {
+  outline: 2px solid #B8955A;
+  outline-offset: 2px;
+}
