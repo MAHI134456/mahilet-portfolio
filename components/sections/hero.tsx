@@ -6,48 +6,13 @@ import { ArrowRight, Download, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
-/* ─── Typing effect for the role tagline ─────────────────── */
-const roles = [
-  "AI / ML ENGINEER",
-  "FULL-STACK AI DEV",
-  "COMPUTER ENGINEER",
-];
-
-function useTypingEffect(words: string[], speed = 60, pause = 1600) {
-  const [text, setText] = useState("");
-  const [wordIndex, setWordIndex] = useState(0);
-  const [deleting, setDeleting] = useState(false);
-
-  useEffect(() => {
-    const current = words[wordIndex % words.length];
-    const timeout = setTimeout(
-      () => {
-        if (!deleting) {
-          const next = current.slice(0, text.length + 1);
-          setText(next);
-          if (next === current) setTimeout(() => setDeleting(true), pause);
-        } else {
-          const next = current.slice(0, text.length - 1);
-          setText(next);
-          if (next === "") {
-            setDeleting(false);
-            setWordIndex((i) => i + 1);
-          }
-        }
-      },
-      deleting ? speed / 1.8 : speed,
-    );
-    return () => clearTimeout(timeout);
-  }, [text, deleting, wordIndex, words, speed, pause]);
-
-  return text;
-}
+/* ─── Static role title ─────────────────── */
+const ROLE_TITLE = "AI ENGINEER";
 
 /* ─── Circular badge text path ───────────────────────────── */
 const BADGE_TEXT = "BUILDING INTELLIGENT SYSTEMS · AI ENGINEER · ";
 
 export function Hero() {
-  const typedRole = useTypingEffect(roles);
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
 
@@ -93,7 +58,7 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="mb-3 font-mono text-xs font-semibold uppercase tracking-[0.25em] text-gold"
           >
-            AI · Machine Learning
+            AI Engineer
           </motion.p>
 
           {/* Editorial headline */}
@@ -107,14 +72,10 @@ export function Hero() {
               style={{ fontFamily: '"Playfair Display", Georgia, serif' }}
             >
               <span className="block text-gold">
-                {mounted ? typedRole : roles[0]}
-                <span
-                  className="ml-1 inline-block h-[0.85em] w-[3px] translate-y-[0.08em] animate-[blink_1s_step-end_infinite] bg-gold align-middle"
-                  aria-hidden="true"
-                />
+                {ROLE_TITLE}
               </span>
               <span className="mt-1 block font-semibold italic text-[#1a1208]/70 dark:text-[#F5F0E8]/60">
-                &amp; Researcher
+                &amp; AI Innovator
               </span>
             </h1>
 
@@ -129,9 +90,9 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.35 }}
             className="mt-5 max-w-sm text-sm leading-relaxed text-[#1a1208]/65 dark:text-[#F5F0E8]/55"
           >
-            I design intelligent systems that combine LLMs, computer vision, and
-            retrieval-augmented generation — turning research-grade ideas into
-            reliable, production-ready products.
+            I build intelligent systems powered by AI and machine learning — 
+            deploying cutting-edge LLMs, computer vision, and deep learning models 
+            to solve real-world problems at scale.
           </motion.p>
 
           {/* CTA row */}
@@ -142,7 +103,9 @@ export function Hero() {
             className="mt-8 flex flex-wrap items-center gap-3"
           >
             <a
-              href="/resume.pdf"
+              href="/data/Mahilet_Alemayehu_CV_final (1).pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-none border border-gold bg-gold px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-widest text-cream-light transition-all duration-200 hover:bg-gold-dark hover:border-gold-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold"
             >
               <Download className="h-3.5 w-3.5" />

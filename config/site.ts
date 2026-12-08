@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Mahilet Alemayehu",
-  title: "Mahilet Alemayehu — AI / Machine Learning Engineer",
+  title: "Mahilet Alemayehu — AI Engineer",
   description:
-    "Portfolio of Mahilet Alemayehu, an Electrical & Computer Engineer and AI/Machine Learning Engineer specializing in LLMs, RAG, computer vision, and full-stack AI systems.",
+    "Portfolio of Mahilet Alemayehu, an AI Engineer specializing in LLMs, retrieval-augmented generation, computer vision, and production AI systems.",
   url: "https://mahilet-alemayehu.dev",
   ogImage: "/og-image.png",
   keywords: [
@@ -12,8 +12,8 @@ export const siteConfig = {
     "LLM Engineer",
     "RAG",
     "Computer Vision",
-    "Full Stack AI Developer",
-    "Electrical and Computer Engineer",
+    "Artificial Intelligence",
+    "Production AI Systems",
   ],
   author: "Mahilet Alemayehu",
   email: "mahilet.alemayehu@example.com",

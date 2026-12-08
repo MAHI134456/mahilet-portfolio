@@ -15,21 +15,19 @@ export const navLinks: NavLink[] = [
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Experience", href: "#experience" },
-  { label: "Education", href: "#experience" },
+  { label: "Education", href: "#education" },
   { label: "Certifications", href: "#certifications" },
   { label: "Contact", href: "#contact" },
 ];
 
 export const roles = [
-  "AI / Machine Learning Engineer",
-  "Full-Stack AI Developer",
-  "Electrical & Computer Engineer",
+  "AI Engineer",
 ];
 
 export const socialLinks: SocialLink[] = [
-  { label: "LinkedIn", href: "https://linkedin.com/in/mahilet-alemayehu", icon: "Linkedin" },
-  { label: "GitHub", href: "https://github.com/mahilet-alemayehu", icon: "Github" },
-  { label: "Email", href: "mailto:mahilet.alemayehu@example.com", icon: "Mail" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/mahilet-alemayehu-395b8a291/", icon: "Linkedin" },
+  { label: "GitHub", href: "https://github.com/MAHI134456/", icon: "Github" },
+  { label: "Email", href: "mailto:mahiletalemayehu36@.com", icon: "Mail" },
   { label: "X", href: "https://x.com/mahilet_ai", icon: "Twitter" },
   { label: "Medium", href: "https://medium.com/@mahilet-alemayehu", icon: "BookOpen" },
   { label: "Kaggle", href: "https://kaggle.com/mahiletalemayehu", icon: "Trophy" },

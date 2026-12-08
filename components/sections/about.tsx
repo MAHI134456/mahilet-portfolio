@@ -6,10 +6,10 @@ import { GraduationCap, Cpu, Sparkles, Bot } from "lucide-react";
 
 const highlights = [
   {
-    icon: Cpu,
-    title: "Electrical & Computer Engineering",
+    icon: Bot,
+    title: "AI Engineer at Scale",
     description:
-      "A BSc foundation in electrical and computer engineering shapes a systems-first approach to every AI project.",
+      "Building and deploying AI systems at the Commercial Bank of Ethiopia, turning research-grade models into production-ready solutions.",
   },
   {
     icon: GraduationCap,
@@ -21,13 +21,13 @@ const highlights = [
     icon: Sparkles,
     title: "LLMs, RAG & Automation",
     description:
-      "Focused on retrieval-augmented generation, large language model integration, and intelligent automation.",
+      "Specialized in retrieval-augmented generation, large language model integration, and intelligent automation pipelines.",
   },
   {
-    icon: Bot,
-    title: "Vision, Robotics & Data",
+    icon: Cpu,
+    title: "Deep Learning & Computer Vision",
     description:
-      "Broad interests spanning computer vision, robotics, and data science — with an eye for real-world deployment.",
+      "Applying deep learning architectures to visual perception and real-world sensing tasks with a focus on deployment.",
   },
 ];
 
@@ -53,15 +53,15 @@ export function About() {
             className="magazine-title text-3xl font-black leading-tight text-[#F5F0E8] sm:text-4xl lg:text-5xl"
             style={{ fontFamily: '"Playfair Display", Georgia, serif' }}
           >
-            Engineering intelligent systems,{" "}
-            <span className="italic text-[#B8955A]">end to end</span>
+            Building AI systems that{" "}
+            <span className="italic text-[#B8955A]">actually work</span>
           </h2>
           {/* Thin rule */}
           <div className="mx-auto mt-5 h-px w-16 bg-[#B8955A]/50" />
           {/* Description */}
           <p className="mx-auto mt-5 max-w-xl font-mono text-sm leading-relaxed text-[#F5F0E8]/40">
-            From circuits to language models — a path built on curiosity and rigorous problem
-            solving.
+            An AI Engineer focused on turning powerful models into reliable, production-ready
+            solutions that solve real problems.
           </p>
         </motion.div>
 
@@ -90,37 +90,31 @@ export function About() {
             <div className="space-y-5 text-sm leading-relaxed text-[#F5F0E8]/55 sm:text-base">
             <p>
               I&apos;m an{" "}
-              <span className="text-[#B8955A]">Electrical &amp; Computer Engineer</span> turned
-              AI/Machine Learning Engineer,{" "}
+              <span className="text-[#B8955A]">AI Engineer</span> specializing in machine learning 
+              systems and production deployment. With a background in{" "}
+              <span className="text-[#B8955A]">Electrical &amp; Computer Engineering</span> and{" "}
               <span className="text-[#B8955A]">
                 currently pursuing an MSc in Artificial Intelligence
               </span>{" "}
-              at Addis Ababa University. My engineering background gave me a systems-level way of{" "}
-              <span className="text-[#B8955A]">thinking</span> — one that treats every model,{" "}
-              <span className="text-[#B8955A]">pipeline</span>, and{" "}
-              <span className="text-[#B8955A]">interface</span> as part of a larger, dependable
-              whole.
+              at Addis Ababa University, I bring a systems-first mindset to every AI project.
             </p>
             <p>
-              I&apos;m passionate about solving{" "}
-              <span className="text-[#B8955A]">real-world problems</span> with AI: building
-              systems that{" "}
-              <span className="text-[#B8955A]">understand language</span>,{" "}
-              <span className="text-[#B8955A]">see the world</span>, and act on it{" "}
-              <span className="text-[#B8955A]">reliably</span>. My work spans{" "}
+              At the{" "}
+              <span className="text-[#B8955A]">Commercial Bank of Ethiopia</span>, I design and 
+              deploy AI-driven systems that support critical banking operations. My work focuses on{" "}
               <span className="text-[#B8955A]">large language models</span>,{" "}
               <span className="text-[#B8955A]">retrieval-augmented generation</span>,{" "}
-              <span className="text-[#B8955A]">computer vision</span>, automation, and robotics,
-              always with production readiness in mind.
+              <span className="text-[#B8955A]">computer vision</span>, and intelligent automation — 
+              always with{" "}
+              <span className="text-[#B8955A]">production readiness</span> and{" "}
+              <span className="text-[#B8955A]">reliability</span> in mind.
             </p>
             <p>
-              Outside of core AI work, I care deeply about{" "}
-              <span className="text-[#B8955A]">data science practices</span> that hold up under
-              real conditions — clean{" "}
-              <span className="text-[#B8955A]">pipelines</span>, thoughtful{" "}
-              <span className="text-[#B8955A]">evaluation</span>, and systems that degrade
-              gracefully rather than fail{" "}
-              <span className="text-[#B8955A]">silently</span>.
+              I believe the best AI engineering happens when you combine{" "}
+              <span className="text-[#B8955A]">cutting-edge research</span> with{" "}
+              <span className="text-[#B8955A]">practical engineering discipline</span> — 
+              building systems that are powerful, maintainable, and ready to serve real users 
+              at scale.
             </p>
           </div>
           </motion.div>
