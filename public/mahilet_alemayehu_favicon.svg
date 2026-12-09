@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MA AI Engineer favicon">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8E2A0"/>
+      <stop offset="48%" stop-color="#D6A642"/>
+      <stop offset="100%" stop-color="#A8751A"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#FFFAF0"/>
+      <stop offset="100%" stop-color="#E8E0D2"/>
+    </linearGradient>
+  </defs>
+  <!-- Transparent canvas; black portfolio backgrounds provide the intended contrast. -->
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="#080808" stroke="#B88A35" stroke-width="1.2"/>
+  <!-- Abstract MA monogram -->
+  <path d="M14 46 V19 L27 32 L40 19 V46" fill="none" stroke="url(#gold)" stroke-width="5.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M29 46 L42 18 L53 46 M34.5 35.5 H49" fill="none" stroke="url(#ivory)" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Orbit accent -->
+  <path d="M9 41 C19 52, 43 51, 55 24" fill="none" stroke="url(#gold)" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="54.5" cy="23.5" r="2.2" fill="#F8E2A0"/>
+</svg>
