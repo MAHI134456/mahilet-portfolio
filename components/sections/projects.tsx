@@ -97,7 +97,7 @@ function CardVisual({ index, theme }: { index: number; theme: (typeof cardThemes
       </div>
     </div>,
 
-    /* NLP sentiment */
+    /* Amharic NLP extractor */
     <div key="2" className="relative flex h-full w-full items-center justify-center overflow-hidden">
       {/* Concentric rings */}
       <div className="absolute h-40 w-40 rounded-full border border-current opacity-[0.07]" />
@@ -113,11 +113,11 @@ function CardVisual({ index, theme }: { index: number; theme: (typeof cardThemes
           className={`magazine-title text-4xl font-black leading-[0.9] ${theme.text}`}
           style={{ fontFamily: '"Playfair Display", Georgia, serif' }}
         >
-          SAVOR
+          AMHARIC
           <br />
-          <span className={theme.sub}>THE</span>
+          <span className={theme.sub}>DATA</span>
           <br />
-          DATA
+          EXTRACT
         </p>
       </div>
       <div className="absolute bottom-4 left-1/2 h-0.5 w-10 -translate-x-1/2 bg-[#B8955A]" />

@@ -86,9 +86,9 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.35 }}
             className="mt-5 max-w-sm text-sm leading-relaxed text-[#1a1208]/65 dark:text-[#F5F0E8]/55"
           >
-            I build intelligent systems powered by AI and machine learning — 
-            deploying cutting-edge LLMs, computer vision, and deep learning models 
-            to solve real-world problems at scale.
+            I build AI and machine learning systems — 
+            designing LLM applications, RAG pipelines, and data-driven solutions 
+            that solve real-world problems in production environments.
           </motion.p>
 
           {/* CTA row */}
@@ -99,7 +99,7 @@ export function Hero() {
             className="mt-8 flex flex-wrap items-center gap-3"
           >
             <a
-              href="/data/Mahilet_Alemayehu_CV_final (1).pdf"
+              href="/data/Mahilet_Alemayehu_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-none border border-gold bg-gold px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-widest text-cream-light transition-all duration-200 hover:bg-gold-dark hover:border-gold-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold"

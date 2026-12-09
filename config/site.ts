@@ -17,5 +17,5 @@ export const siteConfig = {
     "Commercial Bank of Ethiopia",
   ],
   author: "Mahilet Alemayehu Besha",
-  email: "mahilet.alemayehu@example.com",
+  email: "mahiletalemayehu36@gmail.com", // TODO: Replace with verified professional email address
 };

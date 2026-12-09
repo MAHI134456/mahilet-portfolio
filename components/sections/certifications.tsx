@@ -4,16 +4,6 @@ import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { certifications } from "@/content/data";
 
-/* Group certs by category */
-const grouped = certifications.reduce<Record<string, typeof certifications>>(
-  (acc, cert) => {
-    if (!acc[cert.category]) acc[cert.category] = [];
-    acc[cert.category].push(cert);
-    return acc;
-  },
-  {}
-);
-
 export function Certifications() {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
@@ -39,7 +29,7 @@ export function Certifications() {
         </h3>
         <div className="mt-4 h-px w-12 bg-[#B8955A]/50" />
         <p className="mt-4 font-mono text-xs leading-relaxed text-[#F5F0E8]/35">
-          Credentials that back up hands-on experience across ML, cloud, and platform tooling.
+          Credentials that back up hands-on experience in AI, machine learning, and software engineering.
         </p>
       </motion.div>
 

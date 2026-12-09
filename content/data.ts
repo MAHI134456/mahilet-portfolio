@@ -87,7 +87,7 @@ export const skillCategories: SkillCategory[] = [
 
 export const projects: Project[] = [
   {
-    slug: "ai-maintenance-assistant",
+    slug: "ai-electrical-assistant",
     title: "AI Maintenance Assistant for Electrical Equipment",
     summary:
       "An LLM-powered assistant that helps engineers diagnose and resolve electrical equipment faults using natural-language queries.",
@@ -101,7 +101,7 @@ export const projects: Project[] = [
     ],
     tech: ["FastAPI", "Python", "LLMs & RAG", "Generative AI", "PostgreSQL"],
     image: "assistant",
-    github: undefined,
+    github: "https://github.com/MAHI134456/ai-electrical-assistant",
     demo: undefined,
     caseStudy: undefined,
     featured: true,
@@ -121,27 +121,27 @@ export const projects: Project[] = [
     ],
     tech: ["Machine Learning", "Regression", "Classification", "Feature Engineering", "Scikit-learn"],
     image: "smartphone",
-    github: "https://github.com/MAHI134456",
+    github: "https://github.com/MAHI134456/ML_Project_Jiji",
     demo: undefined,
     caseStudy: undefined,
     featured: true,
   },
   {
-    slug: "banking-sentiment-analysis",
-    title: "Banking App Sentiment Analysis",
+    slug: "amharic-ecommerce-data-extractor",
+    title: "Amharic E-Commerce Data Extractor",
     summary:
-      "An NLP pipeline that classifies customer reviews of a banking app using a Linear SVM text classifier.",
+      "An NLP pipeline that extracts structured product data from Amharic-language e-commerce Telegram channels.",
     description:
-      "A natural language processing project analyzing customer sentiment toward a banking mobile application. Text reviews are cleaned, vectorized, and classified with a Linear SVM to surface actionable sentiment trends for product and support teams.",
+      "A data extraction pipeline designed to process unstructured Amharic text from e-commerce Telegram channels. It uses NLP techniques to identify and extract product names, prices, and locations, producing structured datasets suitable for downstream analysis and model training.",
     features: [
-      "Text preprocessing and vectorization pipeline",
-      "Linear SVM sentiment classifier",
-      "Sentiment trend analysis across review categories",
-      "Evaluation with precision, recall, and F1 metrics",
+      "Amharic text preprocessing and tokenisation pipeline",
+      "Named entity recognition for product, price, and location extraction",
+      "Telegram channel data ingestion",
+      "Structured output for downstream ML and analytics workflows",
     ],
-    tech: ["NLP", "Linear SVM", "Text Classification", "Python"],
+    tech: ["NLP", "Python", "Named Entity Recognition", "Data Engineering"],
     image: "sentiment",
-    github: "https://github.com/MAHI134456",
+    github: "https://github.com/MAHI134456/amharic_e_comerce_data_extractor",
     demo: undefined,
     caseStudy: undefined,
     featured: true,

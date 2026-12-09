@@ -7,7 +7,7 @@ import { z } from "zod";
 import { motion, useInView } from "framer-motion";
 import {
   Loader2, Mail, MapPin, Send, CheckCircle2,
-  Github, Linkedin, Twitter, BookOpen, Trophy,
+  Github, Linkedin,
 } from "lucide-react";
 import { socialLinks } from "@/content/data";
 import { siteConfig } from "@/config/site";
@@ -21,7 +21,7 @@ const contactSchema = z.object({
 
 type ContactFormValues = z.infer<typeof contactSchema>;
 
-const iconMap = { Github, Linkedin, Mail, Twitter, BookOpen, Trophy };
+const iconMap = { Github, Linkedin, Mail };
 
 const inputCls =
   "mt-2 w-full border border-[#F5F0E8]/20 bg-[#1f1a10] px-4 py-3 font-mono text-sm text-[#F5F0E8] placeholder-[#F5F0E8]/40 outline-none transition-all duration-200 focus:border-[#B8955A] focus:bg-[#241e12]";
@@ -34,7 +34,7 @@ export function Contact() {
   const { register, handleSubmit, reset, formState: { errors } } =
     useForm<ContactFormValues>({ resolver: zodResolver(contactSchema) });
 
-  async function onSubmit(values: ContactFormValues) {
+  async function onSubmit(_values: ContactFormValues) {
     setStatus("sending");
     try {
       await new Promise((r) => setTimeout(r, 1200));

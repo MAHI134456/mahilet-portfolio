@@ -36,8 +36,8 @@ export function Skills() {
           </h2>
           <div className="mx-auto mt-5 h-px w-16 bg-[#B8955A]/40" />
           <p className="mx-auto mt-5 max-w-xl font-mono text-sm leading-relaxed text-[#1a1208]/45 dark:text-[#F5F0E8]/40">
-            From electrical systems intuition to modern ML and LLM tooling — the stack I use to
-            ship real products.
+            From Computer Engineering foundations to modern ML and LLM tooling — the stack I use to
+            ship real AI products.
           </p>
         </motion.div>
 

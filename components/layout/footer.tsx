@@ -1,9 +1,9 @@
 import Image from "next/image";
-import { Github, Linkedin, Mail, Twitter, BookOpen, Trophy } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import { navLinks, socialLinks } from "@/content/data";
 import { siteConfig } from "@/config/site";
 
-const iconMap = { Github, Linkedin, Mail, Twitter, BookOpen, Trophy };
+const iconMap = { Github, Linkedin, Mail };
 
 export function Footer() {
   const year = new Date().getFullYear();

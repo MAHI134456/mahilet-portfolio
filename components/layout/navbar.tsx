@@ -27,8 +27,8 @@ export function Navbar() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
         scrolled
-          ? "glass shadow-sm shadow-black/[0.03] dark:shadow-black/20"
-          : "bg-[#F5F0E8]/0 dark:bg-transparent"
+          ? "bg-[#F5F0E8]/95 shadow-sm shadow-black/[0.06] backdrop-blur-md dark:bg-[#1c1710]/95 dark:shadow-black/30"
+          : "bg-[#F5F0E8]/90 backdrop-blur-sm dark:bg-[#1c1710]/90"
       )}
     >
       <nav className="section-container flex h-16 items-center justify-between" aria-label="Primary">
@@ -95,7 +95,7 @@ export function Navbar() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="glass overflow-hidden lg:hidden"
+            className="overflow-hidden border-t border-[#1a1208]/10 bg-[#F5F0E8] dark:border-[#F5F0E8]/10 dark:bg-[#1c1710] lg:hidden"
           >
             <ul className="section-container flex flex-col gap-1 py-4">
               {navLinks.map((link) => (

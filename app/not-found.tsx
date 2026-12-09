@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Home, ArrowLeft } from "lucide-react";
+import { Home } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export default function NotFound() {
@@ -21,9 +21,6 @@ export default function NotFound() {
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Button href="/">
             <Home className="h-4 w-4" /> Back to Home
-          </Button>
-          <Button href="/blog" variant="outline">
-            <ArrowLeft className="h-4 w-4" /> Visit the Blog
           </Button>
         </div>
       </motion.div>
