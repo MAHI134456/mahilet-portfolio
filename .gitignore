@@ -1,11 +1,20 @@
-node_modules
-.next
-out
+
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+
+# Environment variables
 .env
 .env.local
+
+# Logs
 *.log
+
+# OS files
 .DS_Store
-#ignoring data files
-/data
-./data
-/public
+
+# Ignore root-level data directory
+/data/
