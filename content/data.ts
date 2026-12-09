@@ -26,11 +26,12 @@ export const roles = [
 
 export const socialLinks: SocialLink[] = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/mahilet-alemayehu-395b8a291/", icon: "Linkedin" },
-  { label: "GitHub", href: "https://github.com/MAHI134456/", icon: "Github" },
-  { label: "Email", href: "mailto:mahiletalemayehu36@.com", icon: "Mail" },
-  { label: "X", href: "https://x.com/mahilet_ai", icon: "Twitter" },
-  { label: "Medium", href: "https://medium.com/@mahilet-alemayehu", icon: "BookOpen" },
-  { label: "Kaggle", href: "https://kaggle.com/mahiletalemayehu", icon: "Trophy" },
+  { label: "GitHub", href: "https://github.com/MAHI134456", icon: "Github" },
+  { label: "Email", href: "mailto:mahiletalemayehu36@gmail.com", icon: "Mail" },
+  // TODO: Verify these URLs are correct before publishing
+  // { label: "X", href: "https://x.com/mahilet_ai", icon: "Twitter" },
+  // { label: "Medium", href: "https://medium.com/@mahilet-alemayehu", icon: "BookOpen" },
+  // { label: "Kaggle", href: "https://kaggle.com/mahiletalemayehu", icon: "Trophy" },
 ];
 
 export const skillCategories: SkillCategory[] = [
@@ -39,82 +40,47 @@ export const skillCategories: SkillCategory[] = [
     icon: "Code2",
     skills: [
       { name: "Python", level: 95 },
-      { name: "JavaScript", level: 85 },
-      { name: "C++", level: 75 },
       { name: "SQL", level: 88 },
-    ],
-  },
-  {
-    title: "Frontend",
-    icon: "LayoutTemplate",
-    skills: [
-      { name: "React", level: 88 },
-      { name: "Next.js", level: 86 },
-      { name: "Tailwind CSS", level: 90 },
-      { name: "HTML / CSS", level: 92 },
-    ],
-  },
-  {
-    title: "Backend",
-    icon: "Server",
-    skills: [
-      { name: "FastAPI", level: 90 },
-      { name: "Node.js", level: 78 },
     ],
   },
   {
     title: "Machine Learning",
     icon: "BrainCircuit",
     skills: [
+      { name: "Machine Learning", level: 92 },
+      { name: "Deep Learning", level: 88 },
       { name: "Scikit-learn", level: 92 },
       { name: "TensorFlow", level: 82 },
       { name: "PyTorch", level: 84 },
       { name: "Pandas", level: 93 },
       { name: "NumPy", level: 93 },
-      { name: "OpenCV", level: 78 },
     ],
   },
   {
-    title: "LLMs & RAG",
+    title: "Generative AI & NLP",
     icon: "Sparkles",
     skills: [
-      { name: "LangChain", level: 87 },
-      { name: "Ollama", level: 80 },
-      { name: "vLLM", level: 75 },
-      { name: "RAG Pipelines", level: 88 },
-      { name: "Vector Databases", level: 82 },
+      { name: "Generative AI", level: 85 },
+      { name: "NLP", level: 87 },
+      { name: "LLMs & RAG", level: 86 },
     ],
   },
   {
-    title: "Vector Databases",
-    icon: "Database",
+    title: "Backend & Data",
+    icon: "Server",
     skills: [
-      { name: "FAISS", level: 85 },
-      { name: "pgvector", level: 78 },
-      { name: "Weaviate", level: 74 },
+      { name: "FastAPI", level: 90 },
+      { name: "REST APIs", level: 88 },
+      { name: "PostgreSQL", level: 85 },
+      { name: "MongoDB", level: 78 },
     ],
   },
   {
-    title: "Data & DevOps",
+    title: "DevOps & Tooling",
     icon: "Cpu",
     skills: [
-      { name: "PostgreSQL", level: 85 },
-      { name: "MySQL", level: 80 },
-      { name: "SQLite", level: 88 },
       { name: "Docker", level: 82 },
-      { name: "Git / GitHub", level: 92 },
-      { name: "Linux", level: 85 },
-    ],
-  },
-  {
-    title: "Soft Skills",
-    icon: "Users",
-    skills: [
-      { name: "Leadership", level: 88 },
-      { name: "Communication", level: 90 },
-      { name: "Problem Solving", level: 95 },
-      { name: "Critical Thinking", level: 92 },
-      { name: "Continuous Learning", level: 97 },
+      { name: "Git", level: 92 },
     ],
   },
 ];
@@ -133,11 +99,11 @@ export const projects: Project[] = [
       "FastAPI backend serving a streaming LLM inference API",
       "Responsive Next.js interface with conversation history",
     ],
-    tech: ["FastAPI", "Next.js", "Python", "LLM Integration", "RAG"],
+    tech: ["FastAPI", "Python", "LLMs & RAG", "Generative AI", "PostgreSQL"],
     image: "assistant",
-    github: "https://github.com/mahilet-alemayehu/ai-maintenance-assistant",
-    demo: "#",
-    caseStudy: "#",
+    github: undefined,
+    demo: undefined,
+    caseStudy: undefined,
     featured: true,
   },
   {
@@ -155,9 +121,9 @@ export const projects: Project[] = [
     ],
     tech: ["Machine Learning", "Regression", "Classification", "Feature Engineering", "Scikit-learn"],
     image: "smartphone",
-    github: "https://github.com/mahilet-alemayehu/smartphone-price-prediction",
-    demo: "#",
-    caseStudy: "#",
+    github: "https://github.com/MAHI134456",
+    demo: undefined,
+    caseStudy: undefined,
     featured: true,
   },
   {
@@ -175,23 +141,22 @@ export const projects: Project[] = [
     ],
     tech: ["NLP", "Linear SVM", "Text Classification", "Python"],
     image: "sentiment",
-    github: "https://github.com/mahilet-alemayehu/banking-sentiment-analysis",
-    demo: "#",
-    caseStudy: "#",
+    github: "https://github.com/MAHI134456",
+    demo: undefined,
+    caseStudy: undefined,
     featured: true,
   },
 ];
 
 export const experience: ExperienceItem[] = [
   {
-    role: "Artificial Intelligence Engineer",
+    role: "AI/ML Engineer",
     company: "Commercial Bank of Ethiopia",
     employmentType: "Full-time",
     location: "Addis Ababa, Ethiopia",
     locationType: "On-site",
     startDate: "Nov 2024",
     endDate: "Present",
-    duration: "1 yr 9 mos",
     description: [
       "Design and deploy AI-driven systems supporting banking operations and decision-making.",
       "Build and maintain machine learning pipelines from data preparation through deployment.",
@@ -204,29 +169,25 @@ export const education: EducationItem[] = [
   {
     degree: "MSc in Artificial Intelligence",
     institution: "Addis Ababa University",
-    period: "2024 – Expected 2028",
+    period: "2024 – Expected June 2028",
     status: "In Progress",
     details:
       "Graduate research focused on large language models, machine learning systems, and responsible AI.",
   },
   {
-    degree: "BSc in Electrical & Computer Engineering",
+    degree: "BSc in Computer Engineering",
     institution: "Hawassa University",
-    period: "2019 – 2023",
+    period: "2018 – 2023",
     status: "Completed",
     details:
-      "Foundational engineering degree covering electrical systems, embedded computing, and signal processing.",
+      "Foundational engineering degree covering computer systems, embedded computing, and software engineering.",
   },
 ];
 
 export const certifications: Certification[] = [
-  { title: "Machine Learning Specialization", issuer: "Coursera", category: "Machine Learning" },
-  { title: "Deep Learning Specialization", issuer: "Coursera", category: "Deep Learning" },
-  { title: "Python for Everybody", issuer: "Coursera", category: "Python" },
-  { title: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", category: "AWS" },
-  { title: "Docker for Developers", issuer: "Docker", category: "Docker" },
-  { title: "Azure AI Fundamentals", issuer: "Microsoft", category: "Microsoft" },
-  { title: "Google Data Analytics", issuer: "Google", category: "Google" },
+  { title: "AI Mastery Training Program", issuer: "Kifiya Financial Technology", category: "Machine Learning" },
+  { title: "AI Fundamentals", issuer: "Udacity", category: "Deep Learning" },
+  { title: "Programming Fundamentals", issuer: "Udacity", category: "Python" },
 ];
 
 export const researchInterests: ResearchInterest[] = [

@@ -7,27 +7,27 @@ import { GraduationCap, Cpu, Sparkles, Bot } from "lucide-react";
 const highlights = [
   {
     icon: Bot,
-    title: "AI Engineer at Scale",
+    title: "AI/ML Engineer at CBE",
     description:
-      "Building and deploying AI systems at the Commercial Bank of Ethiopia, turning research-grade models into production-ready solutions.",
+      "Building and deploying machine learning systems at the Commercial Bank of Ethiopia since November 2024.",
   },
   {
     icon: GraduationCap,
     title: "MSc in Artificial Intelligence",
     description:
-      "Currently pursuing graduate studies in AI at Addis Ababa University, deepening expertise in modern ML systems.",
+      "Currently pursuing graduate studies in AI at Addis Ababa University, with an expected completion of June 2028.",
   },
   {
     icon: Sparkles,
-    title: "LLMs, RAG & Automation",
+    title: "LLMs, RAG & Generative AI",
     description:
-      "Specialized in retrieval-augmented generation, large language model integration, and intelligent automation pipelines.",
+      "Specialized in retrieval-augmented generation, large language model integration, and generative AI pipelines.",
   },
   {
     icon: Cpu,
-    title: "Deep Learning & Computer Vision",
+    title: "BSc Computer Engineering",
     description:
-      "Applying deep learning architectures to visual perception and real-world sensing tasks with a focus on deployment.",
+      "Engineering foundation from Hawassa University (2018–2023) covering computer systems, software, and embedded computing.",
   },
 ];
 
@@ -90,31 +90,30 @@ export function About() {
             <div className="space-y-5 text-sm leading-relaxed text-[#F5F0E8]/55 sm:text-base">
             <p>
               I&apos;m an{" "}
-              <span className="text-[#B8955A]">AI Engineer</span> specializing in machine learning 
-              systems and production deployment. With a background in{" "}
-              <span className="text-[#B8955A]">Electrical &amp; Computer Engineering</span> and{" "}
+              <span className="text-[#B8955A]">AI/ML Engineer</span> at the{" "}
+              <span className="text-[#B8955A]">Commercial Bank of Ethiopia</span>, where I design 
+              and deploy machine learning systems that support critical banking operations. I hold a{" "}
+              <span className="text-[#B8955A]">BSc in Computer Engineering</span> from Hawassa University 
+              and am{" "}
               <span className="text-[#B8955A]">
                 currently pursuing an MSc in Artificial Intelligence
               </span>{" "}
-              at Addis Ababa University, I bring a systems-first mindset to every AI project.
+              at Addis Ababa University.
             </p>
             <p>
-              At the{" "}
-              <span className="text-[#B8955A]">Commercial Bank of Ethiopia</span>, I design and 
-              deploy AI-driven systems that support critical banking operations. My work focuses on{" "}
+              My work focuses on{" "}
               <span className="text-[#B8955A]">large language models</span>,{" "}
               <span className="text-[#B8955A]">retrieval-augmented generation</span>,{" "}
-              <span className="text-[#B8955A]">computer vision</span>, and intelligent automation — 
-              always with{" "}
-              <span className="text-[#B8955A]">production readiness</span> and{" "}
-              <span className="text-[#B8955A]">reliability</span> in mind.
+              <span className="text-[#B8955A]">generative AI</span>, and{" "}
+              <span className="text-[#B8955A]">NLP</span> — building systems that go from 
+              raw data to production-ready inference pipelines.
             </p>
             <p>
-              I believe the best AI engineering happens when you combine{" "}
-              <span className="text-[#B8955A]">cutting-edge research</span> with{" "}
-              <span className="text-[#B8955A]">practical engineering discipline</span> — 
-              building systems that are powerful, maintainable, and ready to serve real users 
-              at scale.
+              I believe the best AI engineering combines{" "}
+              <span className="text-[#B8955A]">research rigor</span> with{" "}
+              <span className="text-[#B8955A]">engineering discipline</span> — 
+              producing models and systems that are reliable, maintainable, and ready 
+              to serve real users at scale.
             </p>
           </div>
           </motion.div>

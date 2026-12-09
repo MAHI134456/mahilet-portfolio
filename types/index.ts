@@ -31,7 +31,7 @@ export interface ExperienceItem {
   locationType: string;
   startDate: string;
   endDate: string;
-  duration: string;
+  duration?: string;
   description: string[];
 }
 

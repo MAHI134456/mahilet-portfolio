@@ -151,7 +151,7 @@ export function Projects() {
             Selected Works
           </p>
           <a
-            href="https://github.com/mahilet-alemayehu"
+            href="https://github.com/MAHI134456"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-[#F5F0E8]/40 transition-colors hover:text-[#B8955A]"

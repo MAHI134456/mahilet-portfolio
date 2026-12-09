@@ -194,9 +194,9 @@ export function Hero() {
           className="z-10 mt-10 flex flex-row justify-around gap-4 lg:mt-0 lg:flex-col lg:justify-center lg:pl-10"
         >
           {[
-            { value: "2+", label: "Years in\nAI Engineering" },
-            { value: "10+", label: "Projects\nShipped" },
-            { value: "25+", label: "ML Models\nTrained" },
+            { value: "Nov 2024", label: "AI/ML Engineer\nat CBE" },
+            { value: "MSc", label: "AI — Addis Ababa\nUniversity" },
+            { value: "3", label: "Open-Source\nProjects" },
           ].map((stat) => (
             <div key={stat.label} className="text-center lg:text-left">
               <p

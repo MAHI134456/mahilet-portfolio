@@ -5,6 +5,21 @@ import { motion, useInView } from "framer-motion";
 import { MapPin } from "lucide-react";
 import { experience } from "@/content/data";
 
+/** Computes a "X yr Y mos" string from a "Mon YYYY" start date to today. */
+function computeDuration(startDate: string): string {
+  const [mon, year] = startDate.split(" ");
+  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const start = new Date(parseInt(year), months.indexOf(mon), 1);
+  const now = new Date();
+  let totalMonths = (now.getFullYear() - start.getFullYear()) * 12 + (now.getMonth() - start.getMonth());
+  if (totalMonths < 1) totalMonths = 1;
+  const yrs = Math.floor(totalMonths / 12);
+  const mos = totalMonths % 12;
+  if (yrs === 0) return `${mos} mo${mos !== 1 ? "s" : ""}`;
+  if (mos === 0) return `${yrs} yr${yrs !== 1 ? "s" : ""}`;
+  return `${yrs} yr${yrs !== 1 ? "s" : ""} ${mos} mo${mos !== 1 ? "s" : ""}`;
+}
+
 export function Experience() {
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
@@ -44,7 +59,7 @@ export function Experience() {
             </span>
 
             <p className="mb-2 font-mono text-[10px] uppercase tracking-widest text-[#8B6B3A]/70 dark:text-[#B8955A]/60">
-              {item.startDate} — {item.endDate} · {item.duration}
+              {item.startDate} — {item.endDate} · {item.duration ?? computeDuration(item.startDate)}
             </p>
             <h4
               className="text-base font-bold text-[#1a1208] dark:text-[#F5F0E8]"
