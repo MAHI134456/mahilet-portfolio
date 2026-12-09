@@ -1,9 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Download, Mail } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { ArrowRight, Download } from "lucide-react";
 import Image from "next/image";
 
 /* ─── Static role title ─────────────────── */
@@ -13,8 +11,6 @@ const ROLE_TITLE = "AI ENGINEER";
 const BADGE_TEXT = "BUILDING INTELLIGENT SYSTEMS · AI ENGINEER · ";
 
 export function Hero() {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
 
   return (
     <section
